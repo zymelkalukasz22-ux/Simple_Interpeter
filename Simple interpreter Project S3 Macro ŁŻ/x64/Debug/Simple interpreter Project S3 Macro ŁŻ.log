@@ -1,0 +1,15 @@
+﻿  main.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\optional(11): warning STL4038: The contents of <optional> are available only with C++17 or later.
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(51,10): error C2039: 'optional': is not a member of 'std'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\sstream(19,1):
+      see declaration of 'std'
+  
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(51,18): error C2143: syntax error: missing ';' before '<'
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(51,10): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(51,36): error C2238: unexpected token(s) preceding ';'
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(131,14): error C2065: 'lookahead_': undeclared identifier
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(132,13): error C2065: 'lookahead_': undeclared identifier
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(134,17): error C2065: 'lookahead_': undeclared identifier
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(139,13): error C2065: 'lookahead_': undeclared identifier
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(140,24): error C2065: 'lookahead_': undeclared identifier
+D:\CiC++\Semestr 3\Simple interpreter Project S3 Macro ŁŻ\Simple interpreter Project S3 Macro ŁŻ\main.cpp(141,13): error C2065: 'lookahead_': undeclared identifier
