@@ -28,7 +28,7 @@ public:
 	Token() = default;
 	//constructor for general 
 	Token(TokenType type, const std::string& text, std::size_t pos) 
-		: Type(type), Text(text), NumberValue(0.0), Position(pos) {}
+		: Type(type), Text(text), Position(pos) {}
 	//constructor for Numbers
 	Token(double value, const std::string& text, std::size_t pos)
 		: Type(TokenType::NUMBER), Text(text), NumberValue(value), Position(pos) {}
